@@ -20,5 +20,7 @@ export const site: SiteProfile = {
   menu: { type: "html", selector: ".wy-menu-vertical" },
   // 版は, パスの先頭 (`/4.4.0/`). 版の一覧は, ページの下にある版の切り替えの最初の一覧 (Downloads などは除く).
   // 翻訳のキャッシュも, 版ごとに分ける
+  // 検索: 版のルート (`/4.4.0/`) の `searchindex.js` (Sphinx の索引) で探す
+  search: true,
   versions: { selector: ".rst-other-versions dl:first-of-type a", pattern: /^\/([^/]+)\// },
 };
